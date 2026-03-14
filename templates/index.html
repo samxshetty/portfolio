@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samridh S Shetty — ISE Student & Developer</title>
+  <meta name="description" content="Samridh S Shetty — Information Science & Engineering student at NMAMIT. Building with Python, AI/ML, and full-stack web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Barlow:wght@400;500&family=Caveat:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <div class="dot-grid" aria-hidden="true"></div>
+  <div class="noise"    aria-hidden="true"></div>
+  <div id="cur"         aria-hidden="true"></div>
+  <div id="cur-ring"    aria-hidden="true"></div>
+
+  <!-- ═══ NAV ═══════════════════════════════════════ -->
+  <header id="hdr">
+    <div class="nav-wrap">
+      <a href="#hero" class="logo">
+        <span class="logo-bracket"><</span>samridhxshetty<span class="logo-bracket">></span>
+        <span class="logo-note hand">← me</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about"      class="nl"><span class="nl-num mono"></span> About</a>
+        <a href="#projects"   class="nl"><span class="nl-num mono"></span> Projects</a>
+        <a href="#experience" class="nl"><span class="nl-num mono"></span> Experience</a>
+        <a href="#gallery"    class="nl"><span class="nl-num mono"></span> Photography</a>
+        <a href="#contact"    class="nl"><span class="nl-num mono"></span> Contact</a>
+        <a href="mailto:samridhshetty2007@gmail.com" class="nl resume-btn">Get in Touch ↗</a>
+      </nav>
+      <button id="hbg" class="hbg" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══ HERO ══════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero-wrap">
+      <div class="hero-margin-note" aria-hidden="true">
+        <span class="hand amber">* ISE '29</span>
+        <svg class="squiggle" viewBox="0 0 60 20" fill="none">
+          <path d="M2 10 Q15 2 30 10 Q45 18 58 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <span class="mono dim">OPEN TO OPPORTUNITIES &nbsp;·&nbsp; UDUPI, INDIA</span>
+      </div>
+
+      <h1 class="hero-name">
+        <span class="reveal-line"><span>SAMRIDH</span></span>
+        <span class="reveal-line italic-line"><span><em>S. Shetty</em></span></span>
+      </h1>
+
+      <div class="hero-underline" aria-hidden="true">
+        <svg viewBox="0 0 500 12" fill="none" preserveAspectRatio="none">
+          <path d="M2 8 Q125 2 250 7 Q375 12 498 5" stroke="var(--amber)" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="hero-tagline">
+        <span class="mono amber">// </span>
+        <span class="hand hero-hand">building things to understand them</span>
+      </div>
+
+      <p class="hero-desc">
+        Information Science &amp; Engineering student at NMAMIT, Nitte.<br />
+        Driven by curiosity in AI, software development, and emerging tech.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn-amber">View my work →</a>
+        <a href="#contact"  class="btn-ghost">Let's talk</a>
+      </div>
+
+      <div class="hero-sticky" aria-hidden="true">
+        <span class="hand">Where do I see myself in 5 years<br/>Building something that impacts everyone !</span>
+      </div>
+    </div>
+    <div class="hero-bg-text" aria-hidden="true">19 yo kid</div>
+  </section>
+
+  <!-- ═══ ABOUT ═════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="section-wrap">
+      <div class="sec-head fade-in">
+        <p class="sec-num mono dim">01 — WHO I AM</p>
+        <h2 class="big-heading">THE STORY<br /><em class="hand-heading">so far</em></h2>
+        <span class="margin-note hand amber fade-in">( still writing it )</span>
+      </div>
+
+      <div class="story-grid">
+        <div class="story-card fade-in">
+          <span class="card-num mono amber">01</span>
+          <div class="card-ruled"></div>
+          <h3 class="card-title">THE BEGINNING</h3>
+          <p class="card-body">Started with Python, broke things late at night, felt most alive while debugging. Won regional TCS Rural IT Quiz. Also received the Best IT Quizzard award at Little Rock Indian School.</p>
+          <span class="card-tag hand">← the spark</span>
+        </div>
+        <div class="story-card fade-in" style="--fd:.08s">
+          <span class="card-num mono amber">02</span>
+          <div class="card-ruled"></div>
+          <h3 class="card-title">THE LEARNING</h3>
+          <p class="card-body">Interned at AIC NITTE Incubation Centre. Attended Techfest IIT Bombay, Microsoft AI Challenge, Deloitte job simulation. Self-learning through doing — every project a new lesson.</p>
+          <span class="card-tag hand">← still going</span>
+        </div>
+        <div class="story-card fade-in" style="--fd:.16s">
+          <span class="card-num mono amber">03</span>
+          <div class="card-ruled"></div>
+          <h3 class="card-title">THE PRESENT</h3>
+          <p class="card-body">First year at NMAMIT. Won HackXpo S04. Member of Finite Loop Club. Part of the crew organising Hackfest S03 — a national 36-hour hackathon with ₹4,00,000+ prize pool.</p>
+          <span class="card-tag hand">← right now</span>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="skills-section fade-in">
+        <div class="skills-header">
+          <p class="mono dim skills-label">WHAT I WORK WITH</p>
+          <span class="hand amber skills-annot">( always adding more ↓ )</span>
+        </div>
+        <div class="skills-cols">
+          <div class="skills-col">
+            <p class="col-head mono">AI / ML</p>
+            <div class="col-rule"></div>
+            <ul>
+              <li><span class="arrow amber">›</span> Python</li>
+              <li><span class="arrow amber">›</span> scikit-learn</li>
+              <li><span class="arrow amber">›</span> ML Pipelines</li>
+              <li><span class="arrow amber">›</span> NLP / spaCy</li>
+              <li><span class="arrow amber">›</span> Computer Vision / OpenCV</li>
+              <li><span class="arrow amber">›</span> Google Gemini API <span class="hand amber tiny-note">*new</span></li>
+            </ul>
+          </div>
+          <div class="skills-col">
+            <p class="col-head mono">WEB &amp; BACKEND</p>
+            <div class="col-rule"></div>
+            <ul>
+              <li><span class="arrow amber">›</span> Flask</li>
+              <li><span class="arrow amber">›</span> HTML / CSS / JS</li>
+              <li><span class="arrow amber">›</span> Firebase &amp; Firestore</li>
+              <li><span class="arrow amber">›</span> Supabase</li>
+              <li><span class="arrow amber">›</span> REST APIs</li>
+              <li><span class="arrow amber">›</span> Full-stack basics</li>
+            </ul>
+          </div>
+          <div class="skills-col">
+            <p class="col-head mono">TOOLS &amp; DEVOPS</p>
+            <div class="col-rule"></div>
+            <ul>
+              <li><span class="arrow amber">›</span> Git &amp; GitHub <span class="hand amber tiny-note">*daily</span></li>
+              <li><span class="arrow amber">›</span> Docker</li>
+              <li><span class="arrow amber">›</span> GitHub Actions / CI-CD</li>
+              <li><span class="arrow amber">›</span> Linux shell</li>
+              <li><span class="arrow amber">›</span> Figma / Miro</li>
+              <li><span class="arrow amber">›</span> Google Colab</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-bar fade-in">
+        {% for s in stats %}
+        <div class="stat-cell">
+          <span class="stat-val amber"
+            {% if s.countup %}data-countup="{{ s.value }}" data-suffix="{{ s.suffix }}"{% endif %}>
+            {{ s.display }}
+          </span>
+          <span class="stat-lbl mono">{{ s.label }}</span>
+          <span class="stat-note hand">{{ s.note }}</span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ PROJECTS ══════════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="section-wrap">
+      <div class="sec-head fade-in">
+        <p class="sec-num mono dim">02 — SELECTED WORK</p>
+        <h2 class="big-heading">THINGS I'VE<br /><em class="hand-heading">built &amp; learned</em></h2>
+        <p class="sec-desc">Each project taught me something I didn't expect to learn.</p>
+      </div>
+
+      <div class="projects-grid">
+        {% for p in projects %}
+        <div class="proj-card fade-in" style="--fd: {{ loop.index0 * 0.07 }}s">
+          <div class="proj-fold" aria-hidden="true"></div>
+          <div class="proj-top">
+            <div class="proj-meta">
+              <span class="proj-num mono amber">{{ '%02d' % loop.index }}</span>
+              <span class="proj-year mono dim">{{ p.year }}</span>
+              <span class="proj-badge {% if p.status == 'winner' %}winner-badge{% elif p.status == 'wip' %}wip-badge{% else %}shipped-badge{% endif %}">
+                {{ p.status | upper }}
+              </span>
+            </div>
+            <div class="proj-icons">
+              {% if p.github %}<a href="{{ p.github }}" target="_blank" rel="noopener" aria-label="GitHub" class="proj-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </a>{% endif %}
+              {% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener" aria-label="Live" class="proj-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+              </a>{% endif %}
+            </div>
+          </div>
+          <h3 class="proj-name">{{ p.name | upper }}</h3>
+          <p class="proj-sub mono dim">{{ p.tagline | upper }}</p>
+          <p class="proj-body">{{ p.desc }}</p>
+          {% if p.annot %}<span class="proj-annot hand amber">{{ p.annot }}</span>{% endif %}
+          <div class="proj-tags">
+            {% for t in p.tech %}<span class="ptag mono">{{ t }}</span>{% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ════════════════════════════════ -->
+  <section id="experience" class="section">
+    <div class="section-wrap">
+      <div class="exp-layout">
+        <div class="exp-left fade-in">
+          <p class="sec-num mono dim">03 — JOURNEY</p>
+          <h2 class="big-heading">WHERE I'VE<br /><em class="hand-heading">grown</em></h2>
+          <p class="exp-desc">Each experience shaped how I think — not just how to build, but why it matters.</p>
+          <div class="edu-card fade-in">
+            <div class="edu-label-row">
+              <p class="mono amber">EDUCATION</p>
+              <span class="hand dim edu-note">( ongoing )</span>
+            </div>
+            <div class="edu-rule"></div>
+            <p class="mono dim small">2025 — 2029</p>
+            <h4 class="edu-deg">B.Tech — Information Science &amp; Engineering</h4>
+            <p class="mono dim small">NMAM Institute of Technology, Nitte</p>
+            <div class="edu-rule" style="margin-top:.8rem"></div>
+            <p class="mono dim small">2012 — 2025</p>
+            <h4 class="edu-deg" style="font-size:.85rem">CBSE Class 1–12</h4>
+            <p class="mono dim small">Little Rock Indian School, Brahmavar</p>
+          </div>
+        </div>
+
+        <div class="exp-right">
+          <div class="timeline-line"></div>
+          {% for e in experience %}
+          <div class="tl-item fade-in" style="--fd: {{ loop.index0 * 0.08 }}s">
+            <div class="tl-dot"></div>
+            <div class="tl-head">
+              <div>
+                <span class="mono dim tl-year">{{ e.period }}</span>
+                <h3 class="tl-title">{{ e.role | upper }}</h3>
+                <p class="tl-org mono dim">{{ e.org }}</p>
+              </div>
+              <span class="tl-type mono dim">{{ e.type | upper }}</span>
+            </div>
+            {% if e.detail %}<p class="tl-body">{{ e.detail }}</p>{% endif %}
+            {% if e.bullets %}
+            <ul class="tl-bullets">
+              {% for b in e.bullets %}<li><span class="mono amber tl-arrow">→</span> {{ b }}</li>{% endfor %}
+            </ul>
+            {% endif %}
+            {% if e.annot %}<span class="tl-annot hand amber">{{ e.annot }}</span>{% endif %}
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CERTIFICATIONS ════════════════════════════ -->
+  <section id="certs" class="section section-certs">
+    <div class="section-wrap">
+      <div class="sec-head fade-in">
+        <p class="sec-num mono dim">03b — CREDENTIALS</p>
+        <h2 class="big-heading">CERTS &amp;<br /><em class="hand-heading">learning</em></h2>
+      </div>
+      <div class="certs-grid">
+        {% for c in certs %}
+        <div class="cert-card fade-in" style="--fd: {{ loop.index0 * 0.06 }}s">
+          <div class="cert-top">
+            <span class="cert-icon mono amber">◈</span>
+            <span class="cert-year mono dim">{{ c.year }}</span>
+          </div>
+          <h4 class="cert-title">{{ c.name }}</h4>
+          <p class="cert-issuer mono dim">{{ c.issuer }}</p>
+          {% if c.note %}<p class="cert-note">{{ c.note }}</p>{% endif %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══════════════════════════════════ -->
+  <section id="gallery" class="section">
+    <div class="section-wrap">
+      <div class="sec-head fade-in">
+        <p class="sec-num mono dim">04 — BEYOND CODE</p>
+        <h2 class="big-heading">THROUGH MY<br /><em class="hand-heading">lens</em></h2>
+        <span class="margin-note hand amber fade-in">( I shoot on weekends )</span>
+      </div>
+      <div class="gallery-grid">
+        {% for photo in photos %}
+        <div class="gal-item fade-in" style="--fd: {{ loop.index0 * 0.06 }}s">
+          <img src="{{ photo.src }}" alt="{{ photo.alt }}" loading="lazy" />
+          <div class="gal-cap mono">{{ photo.alt }}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══════════════════════════════════ -->
+  <section id="contact" class="section">
+    <div class="section-wrap">
+      <div class="contact-layout">
+        <div class="contact-left fade-in">
+          <p class="sec-num mono dim">05 — LET'S CONNECT</p>
+          <h2 class="big-heading">START A<br /><em class="hand-heading">conversation.</em></h2>
+          <p class="contact-desc">
+            I'm a student — still learning, always curious.<br />
+            Open to internships, collaborations, and interesting problems.
+          </p>
+          <div class="social-col">
+            <a href="https://github.com/samxshetty" target="_blank" rel="noopener" class="soc-row">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span class="mono">github.com/samxshetty ↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/samridhxshetty" target="_blank" rel="noopener" class="soc-row">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              <span class="mono">linkedin.com/in/samridhxshetty ↗</span>
+            </a>
+            <a href="mailto:samridhshetty2007@gmail.com" class="soc-row">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span class="mono">samridhshetty2007@gmail.com ↗</span>
+            </a>
+            <a href="tel:+918660184025" class="soc-row">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+              <span class="mono">+91 8660184025 ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right fade-in" style="--fd:.1s">
+          <div class="form-notebook">
+            <div class="form-ruled-header">
+              <span class="hand amber">drop me a note</span>
+            </div>
+            <form id="cform" novalidate>
+              <div class="field-group">
+                <label class="flabel mono dim" for="fn">NAME</label>
+                <input id="fn" name="name" type="text" class="finput" placeholder="Your name" required />
+              </div>
+              <div class="field-group">
+                <label class="flabel mono dim" for="fe">EMAIL</label>
+                <input id="fe" name="email" type="email" class="finput" placeholder="your@email.com" required />
+              </div>
+              <div class="field-group">
+                <label class="flabel mono dim" for="fm">MESSAGE</label>
+                <textarea id="fm" name="message" class="finput fta" rows="6" placeholder="What's on your mind?" required></textarea>
+              </div>
+              <button type="submit" class="btn-amber fsub" id="fsub">Send Message →</button>
+              <p id="fstatus" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="logo"><span class="logo-bracket"><</span>samridhxshetty<span class="logo-bracket">></span></span>
+      <span class="hand amber footer-quote">"still learning"</span>
+      <span class="mono dim">© {{ year }} Samridh S Shetty</span>
+    </div>
+  </footer>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
